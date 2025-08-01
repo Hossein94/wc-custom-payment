@@ -1,0 +1,33 @@
+/* فایل: assets/css/checkout-wizard.css */
+
+.wcpm-step-window {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.step-2 { display: none; }
+
+.wcpm-step-buttons {
+  text-align: right;
+  margin-top: 1.5em;
+}
+
+.wcpm-step-buttons .button {
+  background-color: #2a9d8f;
+  color: #ffffff !important;
+  border: none;
+  padding: 0.6em 1.4em;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-left: 0.5em;
+}
+
+.wcpm-step-buttons .button:hover {
+  background-color: #247369;
+}

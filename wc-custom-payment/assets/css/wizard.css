@@ -1,0 +1,23 @@
+.wcpm-checkout-wizard {
+    margin: 2em 0;
+}
+
+.wcpm-step-window {
+    padding: 1.5em;
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    margin-bottom: 1em;
+}
+
+.wcpm-step-buttons {
+    text-align: right;
+    margin-top: 1em;
+}
+
+.wcpm-step-buttons .button {
+    min-width: 120px;
+}
+
+.wcpm-step-window.step-2 {
+    display: none;
+}
